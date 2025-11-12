@@ -1,0 +1,119 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "content": "HTML es muy facil",
+      "important": false
+    },
+    {
+      "id": "2",
+      "content": "Los browsers solo pueden ejecutar codigo JAVAScript",
+      "important": false
+    },
+    {
+      "id": "3",
+      "content": "GET y POST son los metodos mas importantes del protocolo HTTP",
+      "important": false
+    },
+    {
+      "id": "4",
+      "content": "REACT funciona del lado del cliente",
+      "important": true
+    },
+    {
+      "id": "56ae",
+      "content": "esta es nueva",
+      "important": false
+    },
+    {
+      "id": "b0dc",
+      "content": "esta es nueva",
+      "important": false
+    },
+    {
+      "id": "a5f0",
+      "content": "esta es nueva",
+      "important": false
+    },
+    {
+      "id": "b9f2",
+      "content": "esta es nueva",
+      "important": false
+    },
+    {
+      "id": "dc33",
+      "content": "esta es nueva",
+      "important": false
+    },
+    {
+      "id": "c23f",
+      "content": "hola amigo",
+      "important": false
+    },
+    {
+      "id": "eb22",
+      "content": "Saludos hola",
+      "important": false
+    },
+    {
+      "id": "b171",
+      "content": "david",
+      "important": false
+    },
+    {
+      "id": "65cc",
+      "content": "emnsaje",
+      "important": false
+    },
+    {
+      "id": "4afd",
+      "content": "Ohana",
+      "important": false
+    },
+    {
+      "id": "cf28",
+      "content": "dada",
+      "important": false
+    },
+    {
+      "id": "9b99",
+      "content": "j",
+      "important": false
+    },
+    {
+      "id": "ca82",
+      "content": "f",
+      "important": false
+    },
+    {
+      "id": "10a3",
+      "content": "hg",
+      "important": false
+    },
+    {
+      "id": "f2df",
+      "content": "fds",
+      "important": false
+    },
+    {
+      "id": "ec68",
+      "content": "s",
+      "important": false
+    },
+    {
+      "id": "c1ca",
+      "content": "jose",
+      "important": false
+    },
+    {
+      "id": "3013",
+      "content": "koa",
+      "important": false
+    },
+    {
+      "id": "ff44",
+      "content": "koala",
+      "important": false
+    }
+  ]
+}
